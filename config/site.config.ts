@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'room-inspiration',
       description: 'Room Inspiration articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Lighting Design Guides',
+      slug: 'lighting-guides',
+      description: 'Lighting Design Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Renovation Guides',
+      slug: 'renovation-guides',
+      description: 'Renovation Guides articles and buying advice',
+    },
   ],
 };
 

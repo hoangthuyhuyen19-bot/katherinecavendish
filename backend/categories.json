@@ -33,5 +33,27 @@
       "storage inspiration",
       "hallway ideas"
     ]
+  },
+  {
+    "slug": "lighting-guides",
+    "name": "Lighting Design Guides",
+    "keywords": [
+      "kitchen lighting guide",
+      "layered lighting design",
+      "bedroom lighting tips",
+      "lighting fixture guide",
+      "light temperature guide"
+    ]
+  },
+  {
+    "slug": "renovation-guides",
+    "name": "Renovation Guides",
+    "keywords": [
+      "renovation planning guide",
+      "renovation order of works",
+      "renovation budget guide",
+      "renovation timeline",
+      "hiring tradesmen guide"
+    ]
   }
 ]
