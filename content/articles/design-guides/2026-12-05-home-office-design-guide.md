@@ -6,7 +6,7 @@ category: "design-guides"
 author: "Katherine Cavendish"
 date: "2026-12-05"
 tags: ["home office", "design", "ergonomics", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1768487422639-7ba3900d0f02?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxiZWRyb29tJTIwaW50ZXJpb3IlMjBkZXNpZ258ZW58MHwwfHx8MTc5NjkxODg5OXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/design-guides/seed_a7eb566ccd.jpg"
 ---
 
 # Home Office Design: The Setup That Survives All Day

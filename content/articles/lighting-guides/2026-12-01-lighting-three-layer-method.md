@@ -6,7 +6,7 @@ category: "lighting-guides"
 author: "Katherine Cavendish"
 date: "2026-12-01"
 tags: ["lighting", "design", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxpbnRlcmlvciUyMGxpZ2h0aW5nJTIwbGFtcHxlbnwwfDB8fHwxNzk2OTIxOTA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/lighting-guides/seed_635352da11.jpg"
 ---
 
 # Lighting Design: The Three-Layer Method

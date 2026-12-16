@@ -6,7 +6,7 @@ category: "renovation-guides"
 author: "Katherine Cavendish"
 date: "2026-12-02"
 tags: ["renovation", "planning", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxpbnRlcmlvciUyMGxpZ2h0aW5nJTIwbGFtcHxlbnwwfDB8fHwxNzk2OTIxOTA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/renovation-guides/seed_de949c06be.jpg"
 ---
 
 # Renovation Order of Works: What Happens When

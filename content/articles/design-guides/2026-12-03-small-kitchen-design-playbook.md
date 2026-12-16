@@ -6,7 +6,7 @@ category: "design-guides"
 author: "Katherine Cavendish"
 date: "2026-12-03"
 tags: ["kitchen", "small spaces", "design", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1696762932825-2737db830bbe?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxiZWRyb29tJTIwaW50ZXJpb3IlMjBkZXNpZ258ZW58MHwwfHx8MTc5NjkxODg5OXww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/design-guides/seed_98245ebca3.jpg"
 ---
 
 # Small Kitchen Design: The Space-Maximising Playbook

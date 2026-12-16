@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["kitchen", "worktops", "comparison", "materials"]
 rating: 4.6
 price: "£40–£350 per m²"
-featuredImage: "https://images.unsplash.com/photo-1722605090433-41d1183a792d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjkxNzM1NHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/appliance-reviews/seed_6eb7173af7.jpg"
 pinned: true
 ---
 

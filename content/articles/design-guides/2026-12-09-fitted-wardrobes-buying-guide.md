@@ -6,7 +6,7 @@ category: "design-guides"
 author: "Katherine Cavendish"
 date: "2026-12-09"
 tags: ["bedroom", "fitted wardrobes", "buying guide", "storage"]
-featuredImage: "https://images.unsplash.com/photo-1628745277862-bc0b2d68c50c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc5NjkxNzM1NHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/design-guides/seed_fc34529e41.jpg"
 ---
 
 # Fitted Wardrobes: Your Complete Buying Guide
