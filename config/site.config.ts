@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Appliance & Fitting Reviews',
+      name: 'Appliance Reviews',
       slug: 'appliance-reviews',
-      description: 'Appliance & Fitting Reviews articles and buying advice',
+      description: 'Kitchen appliances reviewed for real family use',
     },
     {
       id: 'category-2',
-      name: 'Interior Design Guides',
-      slug: 'design-guides',
-      description: 'Interior Design Guides articles and buying advice',
+      name: 'Best Home Picks',
+      slug: 'best-home-picks',
+      description: 'Interiors and fittings we would choose again',
     },
     {
       id: 'category-3',
-      name: 'Room Inspiration',
-      slug: 'room-inspiration',
-      description: 'Room Inspiration articles and buying advice',
+      name: 'Design Guides',
+      slug: 'design-guides',
+      description: 'Interior decisions made with your head and heart',
     },
     {
       id: 'category-4',
-      name: 'Lighting Design Guides',
+      name: 'Lighting Guides',
       slug: 'lighting-guides',
-      description: 'Lighting Design Guides articles and buying advice',
+      description: 'Lighting plans that actually work',
     },
     {
       id: 'category-5',
       name: 'Renovation Guides',
       slug: 'renovation-guides',
-      description: 'Renovation Guides articles and buying advice',
+      description: 'Renovation maths: costs, order of works, trades',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

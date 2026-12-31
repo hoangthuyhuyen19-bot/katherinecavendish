@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["appliance","review","comparison"],
-    guides: ["design","guide"],
+    destinations: ["appliance-review","best-home","comparison"],
+    guides: ["guide","design","lighting","renovation"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Fitted Interiors, Done Right',
-    heroFallbackDescription: 'Design guides and fitting advice for kitchens, bedrooms and home offices.',
-    heroCtaText: 'Read The Guide',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Katherine Cavendish Interiors.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Projects',
-    featuredTitle: 'Rooms We Love',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'Appliance & Fitting Reviews',
-    destinationsSubtitle: 'Worktops, appliances and fittings, side by side',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Best Home Picks tested side by side, priced honestly',
 
-    guidesEyebrow: 'Design',
-    guidesTitle: 'Interior Design Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Interiors Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Measuring Up',
-    emptyStateDescription: 'New design guides are being drawn up as we speak.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Design Your Home Well',
-    newsletterDescription: 'Layout ideas and fitting advice, monthly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

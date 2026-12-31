@@ -1,59 +1,66 @@
-[
-  {
-    "slug": "appliance-reviews",
-    "name": "Appliance & Fitting Reviews",
-    "keywords": [
-      "kitchen appliance comparison",
-      "worktop materials compared",
-      "fitted wardrobe comparison",
-      "kitchen hardware review",
-      "built in oven review",
-      "appliance brand comparison"
-    ]
-  },
-  {
-    "slug": "design-guides",
-    "name": "Interior Design Guides",
-    "keywords": [
-      "kitchen design guide",
-      "fitted wardrobe buying guide",
-      "bedroom layout ideas",
-      "home office design tips",
-      "small space design ideas",
-      "kitchen island guide"
-    ]
-  },
-  {
-    "slug": "room-inspiration",
-    "name": "Room Inspiration",
-    "keywords": [
-      "modern kitchen ideas",
-      "bedroom colour schemes",
-      "lighting ideas for home",
-      "storage inspiration",
-      "hallway ideas"
-    ]
-  },
-  {
-    "slug": "lighting-guides",
-    "name": "Lighting Design Guides",
-    "keywords": [
-      "kitchen lighting guide",
-      "layered lighting design",
-      "bedroom lighting tips",
-      "lighting fixture guide",
-      "light temperature guide"
-    ]
-  },
-  {
-    "slug": "renovation-guides",
-    "name": "Renovation Guides",
-    "keywords": [
-      "renovation planning guide",
-      "renovation order of works",
-      "renovation budget guide",
-      "renovation timeline",
-      "hiring tradesmen guide"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "home interiors and fitted kitchens",
+  "rss_sources": [
+    "https://www.idealhome.co.uk/feed",
+    "https://www.home-designing.com/feed",
+    "https://design-milk.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "appliance-reviews",
+      "name": "Appliance Reviews",
+      "keywords": [
+        "integrated appliance review",
+        "best kitchen appliance value",
+        "appliance reliability review",
+        "quiet appliance comparison",
+        "appliance worth the price"
+      ]
+    },
+    {
+      "slug": "best-home-picks",
+      "name": "Best Home Picks",
+      "keywords": [
+        "best kitchen worktop picks",
+        "best value home fittings",
+        "best lighting picks",
+        "best storage solutions",
+        "best budget interiors"
+      ]
+    },
+    {
+      "slug": "design-guides",
+      "name": "Design Guides",
+      "keywords": [
+        "kitchen design guide",
+        "worktop material guide",
+        "colour scheme guide",
+        "open plan design guide",
+        "interior budget guide"
+      ]
+    },
+    {
+      "slug": "lighting-guides",
+      "name": "Lighting Guides",
+      "keywords": [
+        "lighting plan guide",
+        "led vs halogen guide",
+        "kitchen lighting guide",
+        "best value lighting",
+        "lighting colour temperature guide"
+      ]
+    },
+    {
+      "slug": "renovation-guides",
+      "name": "Renovation Guides",
+      "keywords": [
+        "renovation cost guide",
+        "kitchen renovation planning",
+        "renovation mistakes to avoid",
+        "diy vs trades guide",
+        "renovation budget checklist"
+      ]
+    }
+  ]
+}
